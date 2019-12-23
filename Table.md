@@ -51,7 +51,7 @@ Outputs an Element's name, symbol, atomicNumber, period, group, and electronegat
   * A pointer to an Element
 
 ### ```static void printElements()```
-Prints out every element and its attributed to ```std::cout``` by using [```printElement()```](#static-void-printelementelement).
+Prints out every element and its attributes to ```std::cout``` by using [```printElement()```](#static-void-printelementelement).
 
 ### ```static void helpHelp(const std::vector<std::string> &args)```
 Displays all the commands and the info for the commands.
