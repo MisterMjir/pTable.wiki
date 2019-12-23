@@ -7,13 +7,13 @@ Provides utility methods for pTable under the namespace pTable.
 ```STR_PARAM```
 * ```const std::string &```, used for string parameters
 
-## void doNothing() {}
+## ```void doNothing() {}```
 Does nothing
 
-## void doNothing(METHOD_ARGS) {}
+## ```void doNothing(METHOD_ARGS) {}```
 Does nothing, used for ```Method``` structs
 
-## bool checkstrnocase(STR_PARAM str1, STR_PARAM str2)
+## ```bool checkstrnocase(STR_PARAM str1, STR_PARAM str2)```
 Case-insensitive string check
 ```c++
 bool checkstrnocase(STR_PARAM str1, STR_PARAM str2)
@@ -32,7 +32,7 @@ bool checkstrnocase(STR_PARAM str1, STR_PARAM str2)
 ### Return
 A boolean holding ```true``` if the strings passed the check or ```false``` if they failed.
 
-## std::vector<std::string> seperateString(std::string str, std::string sepStr)
+## ```std::vector<std::string> seperateString(std::string str, std::string sepStr)```
 Seperates a string into a vector of substrings separated by whatever you want
 ```c++
 std::vector<std::string> seperateString(std::string str, std::string sepStr)
