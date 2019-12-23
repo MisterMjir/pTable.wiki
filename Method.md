@@ -1,3 +1,4 @@
+# Method
 The method struct. This allows an easy way to add and manage commands for ```Table::handleCommand()```.
 
 [Header (method.h)](https://github.com/MisterMjir/pTable/blob/master/lib/include/method.h)
