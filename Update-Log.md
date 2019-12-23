@@ -1,4 +1,11 @@
 These updates are only a general update of what changed, to see how certain changes work in detail refer to the Wiki page to what you are looking for. If you want to see changes in more detail, compare two commits.
+# 2.2.0
+## General
+Fixed 'strange' output from 2.1.1 (uint8_t is treated as a char so needed to cast most of the uses of it to int)
+
+New Macros! 
+* ```METHOD_ARGS``` can be used instead of ```const std::vector<std::string> &```
+* ```STR_PARAM``` can be used instead of ```const std::string &```
 # 2.1.1
 ## General
 Fixed crash from 2.1.0. Cleaned up code.
