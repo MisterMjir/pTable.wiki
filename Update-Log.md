@@ -1,4 +1,13 @@
 These updates are only a general update of what changed, to see how certain changes work in detail refer to the Wiki page to what you are looking for. If you want to see changes in more detail, compare two commits.
+# 2.1.1
+## General
+Fixed crash from 2.1.0. Cleaned up code.
+## Element Changes
+Now uses int8_t and uint8_t to have a lower memory footprint.
+# 2.1.0
+Added radius and extended `compare` to support radius.
+# 2.0.0
+Made pTable a shared library. Added electronegativity and a `compare` command to compare properties.
 # 1.1.0
 ## General
 
