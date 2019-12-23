@@ -8,7 +8,9 @@ This is a static class, make sure to call ```Table::init()``` before any other T
 
 ## Public Members
 ### ```static void init()```
+This method should be called before any other table methods. It calls [```addElements()```](#static-void-addElements) and [```addMethods()```](#static-void-addMethods) to initialize and fill in data.
 ### ```static void close()```
+This method should be called before the program terminates. It calls [```destroy()```](#static-void-destroy) to clean up memory.
 ### ```static void handleCommand(const std::string &command)```
 ### ```template <typename T> static Element* getElement(T query, bool (*expression)(Element*, T))```
 ### ```static Element* queryElement(const std::string &arg)```
