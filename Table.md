@@ -74,3 +74,6 @@ Destructor, does nothing.
 ### ```static void compareElements(const std::vector<std::string> &args)```
 ### ```static std::vector<Element*> table```
 ### ```static std::vector<Method*> methods```
+
+---
+V 2.1.1
