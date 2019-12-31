@@ -1,4 +1,11 @@
 These updates are only a general update of what changed, to see how certain changes work in detail refer to the Wiki page to what you are looking for. If you want to see changes in more detail, compare two commits.
+# 2.3.0
+## General
+The table data is now in a separate ```.csv``` file in the ```res``` folder. There is a new ```readCSV()``` function in ```utility.h``` that will put each value into a string vector.
+## Macros
+Added ```PTABLE``` prefix to all the ```ifndef``` and ```define``` preprocessor directives.
+
+```VECOTR_STR``` macro added
 # 2.2.0
 ## General
 Fixed 'strange' output from 2.1.1 (uint8_t is treated as a char so needed to cast most of the uses of it to int)
